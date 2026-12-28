@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.tools/
+*.pbf
+*.png
+.check*
+
+.env
+.env.*
+!.env.example
